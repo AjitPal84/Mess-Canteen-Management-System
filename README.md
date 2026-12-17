@@ -354,28 +354,41 @@ Save sanitized screenshots into `docs/screenshots/` using the filenames below (a
 ### Authentication
 | Student Login | Staff & Kitchen Login | Admin / Manager Login |
 | :---: | :---: | :---: |
-| ![Student Login](docs/screenshots/login-student.png) | ![Staff Login](docs/screenshots/login-staff.png) | ![Admin Login](docs/screenshots/login-admin.png) |
+| <img width="1920" height="1080" alt="Screenshot (3778)" src="https://github.com/user-attachments/assets/6c7d57f7-abe8-4fba-9583-845c2f76cf2e" />
+ | <img width="1920" height="1080" alt="Screenshot (3779)" src="https://github.com/user-attachments/assets/916f94d0-11a9-446f-b4ba-30ee23579f5d" />
+ | <img width="1920" height="1080" alt="Screenshot (3780)" src="https://github.com/user-attachments/assets/be0d8ce2-7f90-4d54-9a58-db11c493eba2" />
+ |
 
 ### Student Portal (Verified)
 | Dashboard | Mess Menu & Schedule |
 | :---: | :---: |
-| ![Student Dashboard](docs/screenshots/student-dashboard.png) | ![Mess Menu](docs/screenshots/student-menu.png) |
+| <img width="1920" height="1080" alt="Screenshot (3767)" src="https://github.com/user-attachments/assets/8546d18f-68a2-49c6-bceb-ee9c16f6c9df" />
+|<img width="1920" height="1080" alt="Screenshot (3768)" src="https://github.com/user-attachments/assets/5b538aac-c358-4d3b-995b-cff497be1a62" />
+ |
 
 | Canteen Pre-Order | Mess Leave & Rebates |
 | :---: | :---: |
-| ![Canteen Pre-Order](docs/screenshots/student-canteen.png) | ![Leave & Rebates](docs/screenshots/student-leave.png) |
+| <img width="1920" height="1080" alt="Screenshot (3769)" src="https://github.com/user-attachments/assets/a57764ca-1b43-4c1f-9692-65c28e0553d3" />
+| <img width="1920" height="1080" alt="Screenshot (3770)" src="https://github.com/user-attachments/assets/673447ef-6ad5-4b70-a67f-3744ce682114" />
+|
 
 | Wallet & Transactions | Feedback & Complaints |
 | :---: | :---: |
-| ![Wallet](docs/screenshots/student-wallet.png) | ![Feedback](docs/screenshots/student-feedback.png) |
+| <img width="1920" height="1080" alt="Screenshot (3771)" src="https://github.com/user-attachments/assets/d56187dc-654d-4a68-94e6-8aeadc49c288" />
+| <img width="1920" height="1080" alt="Screenshot (3772)" src="https://github.com/user-attachments/assets/9646cbd5-963a-4917-a95d-c20ad5c80ae3" />
+ |
 
 | Billing & Receipts | Notices & Circulars |
 | :---: | :---: |
-| ![Billing](docs/screenshots/student-billing.png) | ![Notices](docs/screenshots/student-notices.png) |
+| <img width="1920" height="1080" alt="Screenshot (3773)" src="https://github.com/user-attachments/assets/23cbe357-a61e-4d23-82ef-8b357b99a874" />
+ |<img width="1920" height="1080" alt="Screenshot (3774)" src="https://github.com/user-attachments/assets/368ab887-aec9-4b96-bd66-ca0f7f933930" />
+ |
 
 | Help & Support | Profile & Settings |
 | :---: | :---: |
-| ![Help & Support](docs/screenshots/student-support.png) | ![Profile](docs/screenshots/student-profile.png) |
+| <img width="1920" height="1080" alt="Screenshot (3775)" src="https://github.com/user-attachments/assets/f48f1afa-ba92-45c9-9b0a-04a3613e3f56" />
+ | <img width="1920" height="1080" alt="Screenshot (3776)" src="https://github.com/user-attachments/assets/14189c9e-fdcc-4807-b930-86ce66c8d67d" />
+ |
 
 ### Staff & Admin Portals (Pending Capture After Next Verification Pass)
 | Staff QR Scanner & KDS | Admin Overview Dashboard |
